@@ -1,0 +1,7 @@
+# Customer Data - Format: customerId|name|email|phoneNumber|address|registrationDate
+C001|Juan dela Cruz|juan.delacruz@email.com|09171234567|123 Rizal St., Manila|2026-01-15
+C002|Maria Santos|maria.santos@email.com|09281234568|456 Bonifacio Ave., Quezon City|2026-01-20
+C003|Jose Garcia|jose.garcia@email.com|09391234569|789 Aguinaldo St., Makati|2026-01-25
+C004|Ana Reyes|ana.reyes@email.com|09451234570|321 Luna St., Pasig|2026-01-28
+C005|Pedro Ramos|pedro.ramos@email.com|09561234571|654 Mabini Ave., Taguig|2026-01-30
+C006|Josiah B. Sandajan|sandajanjosiah@gmail.com|09701950726|2326 A Leyte St, San Andres Manila|2026-01-31

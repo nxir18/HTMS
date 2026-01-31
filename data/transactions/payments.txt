@@ -1,0 +1,1 @@
+# Payment Data - Format: paymentId|bookingId|amount|paymentMethod|paymentDate|status

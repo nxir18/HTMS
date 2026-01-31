@@ -1,0 +1,1 @@
+# Booking Data - Format: bookingId|customerId|roomId|checkInDate|checkOutDate|numberOfNights|totalAmount|bookingStatus|bookingDate|isPaid
